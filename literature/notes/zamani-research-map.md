@@ -14,7 +14,7 @@ https://www.researchgate.net/scientific-contributions/Seyed-Mohammad-Mahdi-Zaman
 
 این صفحه خودکار گردآوری شده و پروفایل مدیریت‌شده توسط استاد محسوب نمی‌شود.
 
-LinkedIn دارای مقاله PDMS–Ni و عنوان رساله دکتری مطابق سایت دانشگاه:
+نمایه LinkedIn با مقاله PDMS–Ni و عنوان رساله دکتری مطابق سایت دانشگاه
 https://ca.linkedin.com/in/mahdi-zamani-ph-d-5326337b
 
 تطبیق هویت بر اساس نام، مقاله، دانشگاه و رساله قوی است. اطلاعات LinkedIn از محتوای عمومی نمایه‌شده در جست‌وجو دریافت شد؛ دسترسی مستقیم صفحه خطا داد. پروژه‌های خصوصی یا بخش‌های غیرعمومی بررسی نشده‌اند.
@@ -37,7 +37,7 @@ DOI: https://doi.org/10.1016/j.compscitech.2020.108463
 ## کارهای خود استاد با ارتباط روشی
 
 | سال | عنوان / لینک | ارتباط با پروژه حاضر |
-|---|---|---|
+| ---: | ---: | ---: |
 | 2021 | [Studying the effects of process parameters on the mechanical properties in friction stir welding of Al-SiC composite sheets](https://doi.org/10.1007/s00170-021-06852-7) | استفاده از RSM و طراحی 11 حالت آزمایش؛ برای مرحله آینده طراحی آزمایش مفید است، نه سازوکار پراکندگی در PDMS |
 | 2021 | [Friction stir welding of Al-SiC composite sheets: a numerical simulation of residual stresses](https://doi.org/10.1007/s00170-021-07751-7) | مقایسه مدل و آزمایش و اثر پارامترهای فرایند؛ ارتباط موضوعی با حسگر نرم کم است |
 | 2018 | [Multiscale modeling of the mechanical properties of Nextel 720 composite fibers](https://doi.org/10.1016/j.compstruct.2018.08.001) | روش پیوند ریزساختار و خواص مکانیکی و اعتبارسنجی؛ سامانه سرامیکی است |
@@ -60,7 +60,7 @@ DOI: https://doi.org/10.1016/j.compscitech.2020.108463
 
 ## پژوهش‌های بسیار مرتبط گروه؛ استاد نویسنده آن‌ها نیست
 
-### PDMS + CB + Ni، آزمایشگاهی
+### مطالعه آزمایشگاهی ترکیب PDMS، کربن‌بلک و نیکل
 
 **Experimental investigation of a hybrid nickel-carbon black polydimethylsiloxane conductive nanocomposite**
 Sharvari Dhote; Kamran Behdinan; Jan Andrysek; Jia Bian.

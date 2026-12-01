@@ -23,6 +23,6 @@
 - ویدیوی اصلی سازنده: [Three Roll Mill EXAKT 80E PLUS Dispersing + Analysing](https://www.youtube.com/watch?v=jL3nEPLPt98).
 - [توضیح فناوری و پایش فرایند در سایت رسمی EXAKT](https://www.exakt.de/en/three-roll-mills/technology/).
 - [راهنمای EXAKT 80E PLUS، نسخه 02/2017](https://montceram.fr/wp-content/uploads/2020/04/06_BA-EXAKT-80EPLUS-englisch.pdf)، بخش‌های ۷٫۱، ۷٫۲ و ۱۲٫۷ برای سازوکار، اجزا و نمایشگر.
-- [Ha et al., 2019 — Effect of Dispersion by Three-Roll Milling on Electrical Properties and Filler Length of Carbon Nanotube Composites](https://doi.org/10.3390/ma12233823)، برای محدودیت زمان آسیاب و آسیب به CNT؛ نتیجه به سامانه بررسی‌شده آن پژوهش مربوط است.
+- پژوهش اثر زمان آسیاب بر خواص الکتریکی و طول CNT در نمونه‌های همان مطالعه. [Ha et al., 2019 — Effect of Dispersion by Three-Roll Milling on Electrical Properties and Filler Length of Carbon Nanotube Composites](https://doi.org/10.3390/ma12233823)
 
 دانشجو مشاهده ویدیو را گزارش کرده است. بررسی دستیار بر دو تصویر ارائه‌شده، اطلاعات سازنده و راهنمای دستگاه تکیه دارد؛ پخش مستقیم کامل ویدیو در ابزار دستیار در دسترس نبود. این یادداشت، آموزش مستقل راه‌اندازی دستگاه نیست.
