@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # منابع مطالعه مواد و حسگرهای نرم
 
 ## وضعیت و اولویت جاری
@@ -125,3 +127,5 @@ Stassi et al. Flexible Tactile Sensing Based on Piezoresistive Composites: A Rev
 ## روش استخراج
 
 هدف، نوع و گرید مواد، مقدار و مبنای درصد پرکننده، ساختار، فرایند ساخت، شرایط آزمون، یک نتیجه با شماره شکل/جدول و یک محدودیت ثبت شود. [قالب داده](../data/literature/extraction-template.csv)
+
+</div>
